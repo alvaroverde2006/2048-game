@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>2048</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <h1>2048</h1>
+      <div class="scores">
+        <div class="score-box">
+          <span class="label">Puntos</span>
+          <span id="score">0</span>
+        </div>
+        <div class="score-box">
+          <span class="label">Mejor</span>
+          <span id="best">0</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="controls-row">
+      <p class="hint">Une los números para llegar a <strong>2048</strong>. Usa las flechas o desliza.</p>
+      <button id="new-game">Nueva partida</button>
+    </div>
+
+    <div class="board-container">
+      <div id="board" class="board"></div>
+      <div id="overlay" class="overlay hidden">
+        <div class="overlay-content">
+          <p id="overlay-text">¡Has perdido!</p>
+          <button id="overlay-retry">Intentar de nuevo</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
